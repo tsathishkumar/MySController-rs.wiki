@@ -1,6 +1,3 @@
-
-## TODO
-
 - [x] Gracefully handle connection at both side, i.e never panic and wait for both connections
 - [x] Ability to handle ota requests even when there is no controller connected
 - [x] Ability to restart the node using api
