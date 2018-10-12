@@ -54,3 +54,4 @@
 - [ ] MQTT support
 - [ ] Store the "states" of each nodes - to make it standalone
 - [ ] Beats/Telegraph support - to store "telemetri" data
+- [ ] Listen to the I_DISCOVER_RESPONSE messages and maintain the network topology and make it available as an API
